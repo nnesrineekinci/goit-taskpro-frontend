@@ -1,0 +1,1 @@
+import{t as e}from"./Icon-uzmVcXtA.js";import{O as t}from"./index--pEjzB6l.js";var n=t();function r({size:t=`m`}){return n.jsxs(`div`,{className:`logo logo--${t}`,children:[n.jsx(e,{name:`icon-logo`,size:t===`l`?48:32,className:`logo__icon`}),n.jsx(`span`,{className:`logo__text`,children:`Task Pro`})]})}export{r as t};
