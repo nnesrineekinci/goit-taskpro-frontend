@@ -1,1 +1,0 @@
-import{O as e}from"./index-D09AnNGZ.js";var t=e();function n({name:e,size:n=16,className:r}){return t.jsx(`svg`,{className:r,width:n,height:n,"aria-hidden":`true`,children:t.jsx(`use`,{href:`/goit-taskpro-frontend/sprite.svg#${e}`})})}export{n as t};
